@@ -19,9 +19,18 @@ public:
 private:
     lv_obj_t* levels[10];
     lv_point_t charge_line_points[10][2];
+    lv_obj_t* battery_line;
+
+    lv_style_t* main_battery_outline_style_off;
+    lv_style_t* main_battery_outline_style_eco;
+    lv_style_t* main_battery_outline_style_trail;
+    lv_style_t* main_battery_outline_style_turbo;
 
     uint8_t displayedPercent;
     const charge_coords_vert_t* main_battery_coords;
+
+    uint16_t displayedMotorAssistLevel;
+    uint8_t displayedBikeOnOffState;
 
 public:
     BatteryCapacityMonitorMain();

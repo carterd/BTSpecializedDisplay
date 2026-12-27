@@ -634,6 +634,24 @@ static void style_init(bool dark_bg, const lv_font_t* font)
 	lv_style_set_line_color(sp, lv_color_white());
 	lv_style_set_line_rounded(sp, true);
 
+    sp = &display_theme_styles->main_battery_outline_eco;
+    style_init_reset(sp);
+    lv_style_set_line_width(sp, 6);
+    lv_style_set_line_color(sp, lv_color_white());
+    lv_style_set_line_rounded(sp, true);
+
+    sp = &display_theme_styles->main_battery_outline_trail;
+    style_init_reset(sp);
+    lv_style_set_line_width(sp, 6);
+    lv_style_set_line_color(sp, lv_color_white());
+    lv_style_set_line_rounded(sp, true);
+
+    sp = &display_theme_styles->main_battery_outline_turbo;
+    style_init_reset(sp);
+    lv_style_set_line_width(sp, 6);
+    lv_style_set_line_color(sp, lv_color_white());
+    lv_style_set_line_rounded(sp, true);
+
     sp = &display_theme_styles->main_battery_charge_good;
     style_init_reset(sp);
     lv_style_set_line_width(sp, 8);
@@ -652,11 +670,23 @@ static void style_init(bool dark_bg, const lv_font_t* font)
 	lv_style_set_line_color(sp, lv_color_white());
 	lv_style_set_line_rounded(sp, true);
 
-    sp = &display_theme_styles->small_assist_dot_line;
+    sp = &display_theme_styles->small_assist_dot_line_eco;
     style_init_reset(sp);
     lv_style_set_line_width(sp, 3);
 	lv_style_set_line_color(sp, lv_color_make(255, 128, 128));
 	lv_style_set_line_rounded(sp, true);
+
+    sp = &display_theme_styles->small_assist_dot_line_trail;
+    style_init_reset(sp);
+    lv_style_set_line_width(sp, 3);
+    lv_style_set_line_color(sp, lv_color_make(255, 128, 128));
+    lv_style_set_line_rounded(sp, true);
+
+    sp = &display_theme_styles->small_assist_dot_line_turbo;
+    style_init_reset(sp);
+    lv_style_set_line_width(sp, 3);
+    lv_style_set_line_color(sp, lv_color_make(255, 128, 128));
+    lv_style_set_line_rounded(sp, true);
 
     sp = &display_theme_styles->small_battery_outline;
     style_init_reset(sp);

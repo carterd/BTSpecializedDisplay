@@ -14,14 +14,22 @@ public:
     const static assist_coords_t assist_coords_tdisplay;
     const static assist_coords_t assist_coords_tdisplay_s3;
 private:
-    lv_style_t assist_line_style;
     lv_point_t assist_line_points[4][2];
     lv_obj_t* levels[4];
+    lv_style_t* current_dot_line_style;
+    lv_style_t* dot_line_style_eco;
+    lv_style_t* dot_line_style_trail;
+    lv_style_t* dot_line_style_turbo;
 
     uint16_t displayedMotorAssistLevel;
     uint8_t displayedBikeOnOffState;
 
+    bool colorLevels;
+
 public:
+    /// <summary>
+    /// Constructor
+    /// </summary>
     MotorAssistLevelDotMonitorSmall();
 
     /// <summary>

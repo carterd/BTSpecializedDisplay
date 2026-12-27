@@ -89,10 +89,15 @@ typedef struct {
 
         // Line Styles
         lv_style_t main_battery_outline;
+        lv_style_t main_battery_outline_eco;
+        lv_style_t main_battery_outline_trail;
+        lv_style_t main_battery_outline_turbo;
         lv_style_t main_battery_charge_good;
         lv_style_t main_battery_charge_moderate;
         lv_style_t main_battery_charge_bad;
-        lv_style_t small_assist_dot_line;
+        lv_style_t small_assist_dot_line_eco;
+        lv_style_t small_assist_dot_line_trail;
+        lv_style_t small_assist_dot_line_turbo;
         lv_style_t small_battery_outline;
         lv_style_t small_battery_charge_good;
         lv_style_t small_battery_charge_moderate;
